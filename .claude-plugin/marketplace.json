@@ -1,0 +1,18 @@
+{
+  "name": "reelcut-plugins",
+  "owner": {
+    "name": "AI XLabs",
+    "url": "https://usereelcut.com"
+  },
+  "description": "ReelCut's editing skills for Claude: reels, YouTube videos, clipping, captions, thumbnails, motion, research and posting.",
+  "plugins": [
+    {
+      "name": "reelcut",
+      "displayName": "ReelCut",
+      "source": "./plugins/reelcut",
+      "description": "Edit your videos into Reels, TikToks, Shorts and YouTube videos by chatting, with the ReelCut Mac app.",
+      "category": "productivity",
+      "tags": ["video", "reels", "tiktok", "shorts", "youtube", "captions", "editing"]
+    }
+  ]
+}
