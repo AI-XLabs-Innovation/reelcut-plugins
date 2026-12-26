@@ -41,11 +41,11 @@ Skip warm-ups, ad reads, logistics ("subscribe", "next week we'll…"), what onl
    - **Start on the strongest line.** It often sits mid-answer: start there, or move it to the front and leave it out of its old place, so it isn't heard twice.
    - **Cut the run-up.** The host's question goes too, unless the answer makes no sense without it.
    - **Join whole lines.** Each range starts and ends where a sentence does, and the next one follows from it.
-   - **Write `hook` text** (8 words or fewer, one `*highlighted*` word) and a short `title` for the app. The headline claims only what's said in the clip: "a few weeks" isn't "21 days".
+   - **Write `hook` text** (8 words or fewer, one `*highlighted*` word) and a short `title` for the app. It claims only what the clip says, by whom and how surely: "fell" isn't "sold".
 6. **Create them all in one `create_reels` call.** Shared settings (`platform`, `captions`, `tighten`) go at the top level. On a fresh import the first clip becomes reel 1; a reel 1 the creator already edited stays, and if it's a YouTube edit the new reels are Shorts unless you pass another `platform`.
 7. **Mend what it reads back, before any styling.** Under a clip marked ✗ is what's wrong and the `update_plan` that mends it: send that, or a better cut of your own, until it says "reads well". A clip it calls long loses its weakest lines, or stays when the story needs them.
 8. **Style them.** **One style for the batch:** the whole-clip skill they chose, else the first that get_transcript's style line names, on every clip after `create_reels` (`update_plan` `recipe`, each `reel`). Don't ask which first.
-9. **Review.** Call `list_reels`, and `preview_frames` with a `reel` for any that might have framing trouble.
+9. **Review.** `preview_frames` with a `reel` where framing looks off; last before you report, `list_reels`. A clip marked ⚠︎ isn't finished: give it a scene, or say once that the face carries it (`preview_frames` has both calls).
 10. **Report** one line per reel: what it's about and its length.
 11. **When they approve,** call `export_video` with `reel: "all"`, then write each reel's post caption (reelcut-posting).
 
