@@ -45,8 +45,8 @@ Skip warm-ups, ad reads, logistics ("subscribe", "next week we'll…"), what onl
 6. **Create them all in one `create_reels` call.** Shared settings (`platform`, `captions`, `tighten`) go at the top level. On a fresh import the first clip becomes reel 1; a reel 1 the creator already edited stays, and if it's a YouTube edit the new reels are Shorts unless you pass another `platform`.
 7. **Mend what it reads back, before any styling.** Under a clip marked ✗ is what's wrong and the `update_plan` that mends it: send that, or a better cut of your own, until it says "reads well". A clip it calls long loses its weakest lines, or stays when the story needs them.
 8. **Style them.** **One style for the batch:** the whole-clip skill they chose, else the first that get_transcript's style line names, on every clip after `create_reels` (`update_plan` `recipe`, each `reel`). Don't ask which first.
-9. **Review.** `preview_frames` with a `reel` where framing looks off; last before you report, `list_reels`. A clip marked ⚠︎ isn't finished: give it a scene, or say once that the face carries it (`preview_frames` has both calls).
-10. **Report** one line per reel: what it's about and its length.
+9. **Review.** `preview_frames` with a `reel` where framing looks off; last before you report, `list_reels`. A clip marked ⚠︎ isn't finished: `preview_frames` has the call for its scene.
+10. **Report** one line per reel: what it's about, its length, and whatever `list_reels` says to tell them (seconds left on the face alone, names to check).
 11. **When they approve,** call `export_video` with `reel: "all"`, then write each reel's post caption (reelcut-posting).
 
 ## Show the idea
@@ -71,4 +71,4 @@ Transcripts don't label speakers: work it out from questions and answers, "you" 
 - Keep both voices when the exchange is the point; otherwise centre the clip on whoever delivers the payoff.
 - While one talks, the camera sometimes shows the other listening. The read-back names those words: a full-screen scene of what's said covers them.
 
-An example `create_reels` call and a worked podcast walkthrough are in `references/example.md`.
+A worked example is in `references/example.md`.
